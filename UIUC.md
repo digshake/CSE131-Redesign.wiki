@@ -12,7 +12,9 @@ Focus on **CS 124**.
 
 ## Audience(s)?
 
-**<u>CS students. Period.</u>** Everyone else (Engineering, EEs, and Non-Tech) are diverted out to other courses.  It isn't clear that there are pathways in to CS degrees from the other courses.
+**<u>CS students. Period.</u>** Everyone else (Engineering, EEs, and Non-Tech) are diverted out to other courses.  It isn't clear that there are pathways in to CS degrees from the other courses.  
+
+
 
 Non-Majors can take 124, but they have to register for different sections than CS majors. 
 
@@ -118,3 +120,5 @@ Pre-reqs are enforced for all 400-level
 Double booking is not allowed
 
 Oh...they have an undergrad petitions portal.  That's a great idea.
+
+ "CS" is a bit blurry.   There's BS/CS, & Math, & Stats, 4 X+Data Sci, 14 CS+X !!! (What're they thinking!!!), and a CS Minor.  (+ Insanity: Anthro?!?!?! , Astro, Chem, Econ, Geography/GIS, Linguistics, Philosophy (??), Animal Sci (??), Crop Sci, Education, Music, Advertising. Adding Bioeng and Physics.  Madness!!!!)
