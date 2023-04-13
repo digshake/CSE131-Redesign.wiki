@@ -12,9 +12,13 @@ Focus on **CS 124**.
 
 ## Audience(s)?
 
-CS students.  Everyone else (Engineering, EEs, and Non-Tech) are all diverted out to other courses.  It isn't clear that there are pathways in to CS degrees from the other courses.
+**<u>CS students. Period.</u>** Everyone else (Engineering, EEs, and Non-Tech) are diverted out to other courses.  It isn't clear that there are pathways in to CS degrees from the other courses.
 
 Non-Majors can take 124, but they have to register for different sections than CS majors. 
+
+124 assumes no prior CS knowledge/experience...but it's very fast paced.  Only ~2-3% grade gap between those with prior knowledge and those without.
+
+~83% of students earned an A in a recent semester.
 
 ## Learning Outcome(s)?
 
@@ -65,9 +69,28 @@ Major "[Machine Project](https://www.cs124.org/syllabus/Spring2023#mp)" is 30% o
 
 ## Teachability - Division of labor
 
-Asynch & Prep in advance.  Quizzes are proctored (Course Assistants maybe?)
+Asynch & Prep in advance.  Quizzes are proctored kinda (Course Assistants maybe?)
+
+Homeworks appear to be online / autograded (I think):  30% of grade
+
+Almost no human grading of quizzes (40% of grade):
+
+> "No course staff are involved in grading CS 124 exams, so please do not appeal your grade to the course staff." ([here](https://www.cs124.org/syllabus/Spring2023#quizzes:~:text=No%20course%20staff%20are%20involved%20in%20grading%20CS%20124%20exams%2C%20so%20please%20do%20not%20appeal%20your%20grade%20to%20the%20course%20staff.)) (Home of [PrairieTest](https://us.prairietest.com/) after all..)
+
+Machine Project (30%)...Appears to be about meeting milestones.  Not clear on how this is assessed.  
 
 ## Undergrad Community
+
+Focus on community (and forum is about community):
+
+> And please feel free to help other students in the class that might not know as much as you. One of the best things about computer science is the community of generous and patient people willing to help beginners get started. ([here](https://www.cs124.org/syllabus/Spring2023#general-education-information:~:text=And%20please%20feel%20free%20to%20help%20other%20students%20in%20the%20class%20that%20might%20not%20know%20as%20much%20as%20you.%20One%20of%20the%20best%20things%20about%20computer%20science%20is%20the%20community%20of%20generous%20and%20patient%20people%20willing%20to%20help%20beginners%20get%20started.))
+
+
+## TA Involvement
+
+CA: Course Assistant. 
+
+They have a course ([CS 199](https://cs.illinois.edu/academics/courses/CS199-120228)). 1 hour, S/U grading. 
 
 Looks like CAs run parts, like a help desk?
 
@@ -83,12 +106,6 @@ Not sure about titles:
 * 9 TAs 
 * 35 Associates 
 * ~230 Assistants
-
-## TA Involvement
-
-CA: Course Assistant. 
-
-They have a course ([CS 199](https://cs.illinois.edu/academics/courses/CS199-120228)). 1 hour, S/U grading. 
 
 ## Misc notes.
 
