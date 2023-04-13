@@ -1,5 +1,5 @@
 
-## Courses:
+## Courses
 
 * [CS101](https://cs.illinois.edu/academics/courses/CS101-120228): For non-CS (Engineering); Python based
 * [CS 105](https://cs.illinois.edu/academics/courses/CS105-120228): For non-Tech; Python based (and Excel concepts)
@@ -7,6 +7,8 @@
    * Publicly available version: [https://www.learncs.online/](https://www.learncs.online/). 
 * [CS 128](https://cs.illinois.edu/academics/courses/CS128-120228) / [Official Page](https://cs128.org/): CS2?  C++ / OOP
 * [ECE 220](https://courses.illinois.edu/schedule/DEFAULT/DEFAULT/ECE/220): C/ASM for EE students. (Accepted as Data Structures Pre-req
+
+Focus on **CS 124**.
 
 ## Audience(s)?
 
@@ -59,6 +61,8 @@ Async. Weekly, 50-minute synchronous quizzes are the only synchronous component 
 
 **Daily lessons!**  Like, every weekday. _Every_ weekday.
 
+Major "[Machine Project](https://www.cs124.org/syllabus/Spring2023#mp)" is 30% of grade.  A single, large project that is built in stages w/ checkpoints. 
+
 ## Teachability - Division of labor
 
 Asynch & Prep in advance.  Quizzes are proctored (Course Assistants maybe?)
@@ -88,7 +92,7 @@ They have a course ([CS 199](https://cs.illinois.edu/academics/courses/CS199-120
 
 ## Misc notes.
 
-Focus primarily on CS 128 is required for Data Structures.
+Focus primarily on CS 124.  CSE 124 is pre-req for CS 128.  128 is required for Data Structures.
 
 [Details on Course Restrictions and Enrollment Caps](https://cs.illinois.edu/academics/undergraduate/registration/cs-course-restrictions-enrollment-caps)
 
