@@ -8,4 +8,4 @@ Next Meeting:
 
 4/14/23?
 
-[Misc]
+[Misc](https://github.com/digshake/CSE131-Redesign/wiki/Misc)
