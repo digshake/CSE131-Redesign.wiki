@@ -5,6 +5,8 @@ Audience(s)?
 
 **CSCI005 HM** - Introduction to Computer Science - Introduction to elements of computer science. Students learn computational problem-solving techniques and gain experience with the design, implementa­tion, testing, and documentation of programs in a high-level language. In addition, students learn to design digital devices, understand how computers operate, and learn to program in a small machine language. Students are also exposed to ideas in computability theory. The course also integrates societal and ethical issues related to computer science
 
+[CS5 webpage](https://www.cs.hmc.edu/twiki/bin/view/CS5)
+
 **CSCI005GR HM** - Introduction to Biology and Computer Science - This course introduces fundamental concepts from the Core course [CSCI005 HM](https://catalog.hmc.edu/preview_course_nopop.php?catoid=20&coid=6676) using biology as the context for those computational ideas. Students see both the intellectual and practical connections between these two disciplines and write computer programs to explore biological phenomena. Biology topics include the basics of bio­chemistry, the central dogma, population genetics, molecular evolution, metabolism, regulation, and phylogenetics. Computer science material includes basic data types and control structures, recursion, dynamic programming, and an introduction to automata and computability. This course fulfills the computer science Core requirement at Harvey Mudd College. It does not fulfill the Harvey Mudd biology Core requirement.
 
 Permission of instructor needed for below:
