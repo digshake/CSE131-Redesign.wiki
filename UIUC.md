@@ -14,8 +14,6 @@ Focus on **CS 124**.
 
 **<u>CS students. Period.</u>** Everyone else (Engineering, EEs, and Non-Tech) are diverted out to other courses.  It isn't clear that there are pathways in to CS degrees from the other courses.  
 
-
-
 Non-Majors can take 124, but they have to register for different sections than CS majors. 
 
 124 assumes no prior CS knowledge/experience...but it's very fast paced.  Only ~2-3% grade gap between those with prior knowledge and those without.
@@ -70,6 +68,8 @@ Async. Weekly, 50-minute synchronous quizzes are the only synchronous component 
 Major "[Machine Project](https://www.cs124.org/syllabus/Spring2023#mp)" is 30% of grade.  A single, large project that is built in stages w/ checkpoints. 
 
 ## Teachability - Division of labor
+
+Probably no.  Scale and infrastructure are pretty challenging to "hand off".  The mix of languages, TA management, etc. are a challenge.  On the other hand, it's all online/available. 
 
 Asynch & Prep in advance.  Quizzes are proctored kinda (Course Assistants maybe?)
 
