@@ -24,6 +24,4 @@ Teachability - Division of labor
 
 Undergrad Community
 
-TA Involvement[Print (opens a new window)](https://catalog.hmc.edu/preview_course_nopop.php?catoid=20&coid=6676&print)
-[Help (opens a new window)](https://catalog.hmc.edu/help.php?catoid=20)
-CSCI005 HM - Introduction to Computer Science
+TA Involvement
