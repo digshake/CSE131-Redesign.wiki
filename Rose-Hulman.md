@@ -3,7 +3,7 @@
 
 [Fall 2018/2019 Semester](https://www.rose-hulman.edu/class/csse/csse120/202010/)
 
-[SP23 (current](https://www.rose-hulman.edu/class/csse/csse120/202330/)
+[SP23 (current)](https://www.rose-hulman.edu/class/csse/csse120/202330/)
 
 > An introduction to procedural and object-oriented programming with an emphasis on problem solving. Problems may include visualizing scientific or commercial data, interfacing with external hardware such as robots, or solving numeric problems from a variety of engineering disciplines. Procedural programming concepts covered include data types, variables, control structures, arrays, and data I/O. Object-oriented programming concepts covered include object creation and use, object interaction, and the design of simple classes. Software engineering concepts covered include testing, incremental development, understanding requirements, and teamwork.
 
