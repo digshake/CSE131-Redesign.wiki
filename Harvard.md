@@ -63,4 +63,6 @@ TAs/Teaching fellows run sections. Not sure of instructor involvement
 Big effort into community building activities (fall only) - career fair, hackathon, cs50 lunches, cs50 puzzle day
 
 Built to be taught online (edX). So substantial effort in scaling tools and such.
+
+Basics in C, but introduces other languages afterwards (python, javascript, html, css, sql)
  
