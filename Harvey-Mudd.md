@@ -40,3 +40,6 @@ TA Involvement
 Office hours daily(~4-6 hours per day/night), weekly grading meeting
 
 **My takeaways**
+Resources are shared between all Claremont colleges (5 of them), but multiple live lecture sessions each ran by a unique instructor.
+
+Variations of the course with a focus on different CS majors available (CS5 for CS majors, CS + math majors, CS5 Green with a focus on computational biology for CS + computational bio majors). Also, single course that accounts for 131 and 247 credit for those coming in with programming experience.
