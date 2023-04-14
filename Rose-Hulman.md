@@ -62,6 +62,12 @@ Grade:  3 exams + 1 project.  (Wait...no HW?)
 
 ## Teachability - Division of labor
 
+Seems to be single instructor.  I think RH has small class sizes and limits enrollment.
+
 ## Undergrad Community
 
+Not clear. 
+
 ## TA Involvement
+
+Not clear. 
