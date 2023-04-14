@@ -65,7 +65,7 @@ Python (PyCharm IDE)
   * Quizzes are participation only:  low stakes, full-credit for reasonable attempts. 
 
 
-Exams split between paper and online. 
+Exams split between paper and online. (They have an [admission ticket](https://www.rose-hulman.edu/class/csse/csse120/202330/ExamInformation/Exam1/index.html) system?)
 
 Grade:  3 exams + 1 project.  (Wait...no HW?...But must pass all prep and coding assignments to pass course: "To pass the course, you must complete (to the satisfaction of your instructor) ALL the Preparations and ALL the PyCharm coding exercises.")
 
@@ -83,3 +83,9 @@ Not clear.
 
 Yes --- In-class assistants. Answer questions with Teams (?). 
 
+## Content
+
+Vars, conditionals/selection, iteration, UML+Box&Pointer Diagrams, functions, unit testing, classes (implementation & use), mutation, ..
+
+
+It's not clear what data structures are covered.  No clear mention of `list`, `dict`, `set`, etc.  
