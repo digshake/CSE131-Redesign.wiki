@@ -38,3 +38,5 @@ Course highlights summer research, TAing, etc. on day one of class.
 
 TA Involvement
 Office hours daily(~4-6 hours per day/night), weekly grading meeting
+
+**My takeaways**
