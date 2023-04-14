@@ -7,7 +7,15 @@
 
 > An introduction to procedural and object-oriented programming with an emphasis on problem solving. Problems may include visualizing scientific or commercial data, interfacing with external hardware such as robots, or solving numeric problems from a variety of engineering disciplines. Procedural programming concepts covered include data types, variables, control structures, arrays, and data I/O. Object-oriented programming concepts covered include object creation and use, object interaction, and the design of simple classes. Software engineering concepts covered include testing, incremental development, understanding requirements, and teamwork.
 
+Sequence:
+
+Intro. to Software Development -> Object Oriented (220) -> Data Structures (230)
+
+They are on a quarter system (fall, winter, spring, summer).  The 120+220 sequence is 20 weeks, so a bit more than 131. 
+
 ## Audience(s)?
+
+Seems like a CS focus, but not clear on enrollment limitations.
 
 ## Learning Outcome(s)?
 
@@ -52,17 +60,20 @@ Python (PyCharm IDE)
 
 3 days/week, 10 weeks (30 sessions): 
 * [Flipped](https://www.youtube.com/watch?v=f5325UJmkE4) 
-* Prep before each session:  Reading, videos, and a quiz
-* 
+  * Crazy....YouTube...Wonder what their ad revenue is???
+* Prep before each session:  Reading, videos, quiz, & follow-along activities
+  * Quizzes are participation only:  low stakes, full-credit for reasonable attempts. 
 
 
 Exams split between paper and online. 
 
-Grade:  3 exams + 1 project.  (Wait...no HW?)
+Grade:  3 exams + 1 project.  (Wait...no HW?...But must pass all prep and coding assignments to pass course: "To pass the course, you must complete (to the satisfaction of your instructor) ALL the Preparations and ALL the PyCharm coding exercises.")
 
 ## Teachability - Division of labor
 
-Seems to be single instructor.  I think RH has small class sizes and limits enrollment.
+Seems to be single instructor per section.  I think RH has small class sizes and limits enrollment.
+
+Institution has 1:20 class sizes (1:11 faculty:student).  Not clear if this applies to CS120.
 
 ## Undergrad Community
 
@@ -70,4 +81,5 @@ Not clear.
 
 ## TA Involvement
 
-Not clear. 
+Yes --- In-class assistants. Answer questions with Teams (?). 
+
