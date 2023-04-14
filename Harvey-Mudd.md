@@ -9,6 +9,8 @@ Audience(s)?
 
 **CSCI005GR HM** - Introduction to Biology and Computer Science - This course introduces fundamental concepts from the Core course [CSCI005 HM](https://catalog.hmc.edu/preview_course_nopop.php?catoid=20&coid=6676) using biology as the context for those computational ideas. Students see both the intellectual and practical connections between these two disciplines and write computer programs to explore biological phenomena. Biology topics include the basics of bio­chemistry, the central dogma, population genetics, molecular evolution, metabolism, regulation, and phylogenetics. Computer science material includes basic data types and control structures, recursion, dynamic programming, and an introduction to automata and computability. This course fulfills the computer science Core requirement at Harvey Mudd College. It does not fulfill the Harvey Mudd biology Core requirement.
 
+[CS5Green](https://www.cs.hmc.edu/twiki/bin/view/CS5Green/CourseSyllabus)
+
 Permission of instructor needed for below:
 **CSCI042 HM** - Principles and Practice of Computer Science <--- accelerated course for those coming in with programming experience - Accelerated breadth-first introduction to computer science as a discipline for students (usually first-year) who have a strong programming background. Computational models of functional, object-oriented, and logic programming. Data structures and algorithm analysis. Computer logic and architecture. Grammars and parsing. Regular expressions. Computability. Extensive practice constructing applications from principles, using a variety of languages. Successful completion of this course satisfies the [CSCI005 HM] Core requirement and [CSCI060 HM] coursework.
 
@@ -16,14 +18,23 @@ Permission of instructor needed for below:
 
 
 Learning Outcome(s)?
-
+Data representation (data, strings, and structures); functions; recursion; top down vs. bottom-up problem solving; circuit design; assembly language; iteration, lists, and dictionaries; objects and classes; a bit of theory (state-machine models of computation and computability)
 
 Programming Language(s)?
+Python
 
 Course Structure
+lecture two days per week, 2.5 hours total
+lab 1 day per week, 2 hours (guide help with HW, not required, but encouraged)
+Homework each week - ~5 short problems
+Open ended final project
+45% homeworks, 50% exams (3 exams), 5% quizzes
 
 Teachability - Division of labor
+Instructors run lecture - multiple instructors - 2 sections, I assume 1 instructor per section
 
 Undergrad Community
+Course highlights summer research, TAing, etc. on day one of class.
 
 TA Involvement
+Office hours daily(~4-6 hours per day/night), weekly grading meeting
