@@ -54,4 +54,13 @@ TA Involvement
 Head-TAs, teaching fellows run/lead sections.
 Weekly office hours (Wednesday - Sunday) - Students must sign up for a office hour slot (would help with planning, scheduling, etc.)
 Open office hours on Sundays.
+
+**My takeaways:**
+Some interesting ideas to help with course management and instructor workload - All extra resources, events, are focused in one semester. Spring/Summer teaching load is minimal (record in the Fall. repeat in Spring and Summer exact same with recorded lectures). Planning/revamp cycle is now fixed to every Fall.
+
+TAs/Teaching fellows run sections. Not sure of instructor involvement
+
+Big effort into community building activities (fall only) - career fair, hackathon, cs50 lunches, cs50 puzzle day
+
+Built to be taught online (edX). So substantial effort in scaling tools and such.
  
