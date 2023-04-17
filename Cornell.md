@@ -10,7 +10,9 @@ Teachability - Division of labor
 
 Undergrad Community
 
-TA InvolvementCornell University: 
+TA Involvement
+
+Cornell University: 
 1.Three main introductory computing courses (CS1110, CS1112, CS2110) but none of them counted as core CS course but CS2110 serves as a pre-req for one core CS course CS3110
      Pre-First year students: 2 credits (May not count towards Engineering degree) 
 2.There are crash courses in Python and MATLAB available as well.
@@ -37,8 +39,11 @@ Iterations, functions, arrays, recursion, OOP-classes, subclasses, Inheritance, 
 
 CS 2110 – Object Programming and Data Structures
 Notes: Intermediate java programing with focus on OOP (classes, objects, subclasss, types), GUIs, Algorithm complexity Analysis, recursion, testing, program correctness (loop invariants) searching/sorting, data structure (list, tree, stacks, queues, heaps, search trees, hash tables, graphs) graph algorithm
+
 https://classes.cornell.edu/browse/roster/SP23/class/CS/2110 
+
 https://classes.cornell.edu/browse/roster/SP23/class/CS/1110 
+
 https://classes.cornell.edu/browse/roster/SP23/class/CS/1112 
 
 Core CS course: CS 3110 – Data Structures and Functional programming
