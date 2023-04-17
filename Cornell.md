@@ -14,10 +14,10 @@ TA Involvement
 
 Cornell University: 
 
-1.Three main introductory computing courses (CS1110, CS1112, CS2110) but none of them counted as core CS course but CS2110 serves as a pre-req for one core CS course CS3110
+1. Three main introductory computing courses (CS1110, CS1112, CS2110) but none of them counted as core CS course but CS2110 serves as a pre-req for one core CS course CS3110
      Pre-First year students: 2 credits (May not count towards Engineering degree) 
 
-2.There are crash courses in Python and MATLAB available as well.
+2. There are crash courses in Python and MATLAB available as well.
      Short course on python https://classes.cornell.edu/browse/roster/SP23/class/CS/1133
      Short course on MATLAB https://classes.cornell.edu/browse/roster/SP23/class/CS/1132 
 
