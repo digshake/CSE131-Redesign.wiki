@@ -8,6 +8,6 @@ Latest Meeting:
 
 Next Meeting:
 
-4/28/23?
+Online in August?
 
 [Misc](https://github.com/digshake/CSE131-Redesign/wiki/Misc)
