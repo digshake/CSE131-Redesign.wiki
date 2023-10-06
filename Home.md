@@ -6,8 +6,8 @@ Latest Meeting:
 
 [3/31/23](https://github.com/digshake/CSE131-Redesign/wiki/March-31,-2023)
 
-Next Meeting:
+[10/06/23](https://github.com/digshake/CSE131-Redesign/wiki/10-06-23)
 
-Online in August?
+Next Meeting: TBD
 
 [Misc](https://github.com/digshake/CSE131-Redesign/wiki/Misc)
