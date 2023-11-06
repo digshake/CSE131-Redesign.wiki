@@ -11,3 +11,7 @@ Options to move away from paper and pencil exams:
   * Others?
 
 * Testing center (distant future, perhaps?)
+
+Frequency of exams:
+
+Could we test more frequently? Once per module? Exams would be smaller, more routine, less pressure.
